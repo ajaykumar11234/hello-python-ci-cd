@@ -1,1 +1,2 @@
-print("Hello from Docker container!")
+def greet():
+    return "Hello World"
